@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio.com</title>
+    <style>
+        .home{
+            background-color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 5px 20px 15px grey;
+            padding: 10px 0;
+            position: relative;  /* NOT sticky */
+            transition: all 0.4s ease;
+        }
+        
+        .home a{
+           
+            font-weight: 600;
+            transition: 0.3s; 
+           text-decoration: none;
+           background-color: royalblue;
+           color: white;
+           border-radius: 200px; 
+           margin: 15px 15px 15px 0;
+           padding: 15px 30px; 
+         } 
+         
+        .home a:hover{
+            background-color: blue;
+        }
+        .bttn {
+            width: 25%;
+            padding:25px;
+            background-color: black;
+            color:lightsalmon;
+            font-weight: bold;
+            border-radius: 30px;
+            border: 1px solid wheat;
+            
+        }
+        .bttn:hover {
+            background-color: cornflowerblue;
+        }
+       
+        
+        .slides{
+            animation-name: slide;
+            position: relative;
+            animation: slide 2s infinite alternate ;
+        }
+        @keyframes slide {
+            from{left: -30px; opacity: 0.3;}
+            to{ left: 30px; opacity: 1;}
+        }
+        .about{
+            color: black;
+            display:flex;
+            font-size: 150%;
+
+        
+        }
+        .para{
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        @keyframes dramatic-shift{
+            0%{ color:red;}
+            25%{ color:blue;}
+            75%{ color: green;}
+        }
+        .color-changing-text{
+          font-family:Arial, Helvetica, sans-serif;
+          text-align:center;
+          animation-name:dramatic-shift;
+          animation-duration:4s;
+          animation-iteration-count: infinite;
+          animation-timing-function: ease-in-out;
+        }
+    .works{
+        border:2px solid;
+        padding:20px;
+        text-align:center;
+    }
+    .container{
+        display:flex;
+        justify-content: center;
+        gap:25px;
+        flex-wrap: wrap;
+    }
+    .card{
+        width: 200px;
+        background-color:yellowgreen;
+        padding:10px;
+        border-radius: 10px;
+        text-align:center;
+        transition:0.3s;
+        box-shadow: 0px 5px 15px rgb(0,0,0,0.4);
+    }
+    .card img{
+      width:100%;
+      border-radius: 10px;
+    }
+    .card p{
+        font-weight:bold;
+        transition:0.3s;
+    }
+    .card:hover{
+        transform: translateY(-30px);
+        transform:scale(1.1);
+        box-shadow: 0px 5px 15px rgb(0,0,0,0.4);
+    }
+    .skill{ background: black;
+        color: white;
+    }
+    .foot{
+        background-color:dimgray;
+        color: white;  
+    }
+
+           .title{
+                text-align: center;
+                color: black;
+                margin-top: 40px;
+                margin-bottom: 20px;
+            }
+            .contact-sec{
+                background-color: royalblue;
+                padding: 80px 0;
+                display: flex;
+                justify-content: center;
+            }
+            .cntct{
+                background-color: white;
+                width:350px;     
+                padding: 25px;
+                 border-radius: 15px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+                text-align: center;
+            }
+            input, textarea{
+                 width: 90%;
+                   padding: 10px;
+                border-radius: 15px;
+                border: 1px solid #ccc;
+                 margin-bottom: 15px;
+                box-sizing: border-box;
+            }
+            .sub{
+                background-color: royalblue;
+                color: white;
+                 border: none;
+                font-weight: bold;
+                padding: 10px 20px;
+                cursor: pointer;             
+                transition: transform 0.2s ease;          
+            }
+            .sub:hover{ 
+                transform:scale(1.05);
+            
+            }
+            h2{
+                margin-top: 5px;
+                margin-bottom: 30px;
+            }  
+    </style>
+</head>
+<body>
+    <header>
+        <center><h1>Welcome To My Portfolio </h1></center>
+        <nav class="home">       
+        <a href="#home" >Home</a>
+        <a href="#about" >About</a>
+        <a href="#experience">Experience</a>
+        <a href="#works">Works</a>
+        <a href="#skills" >Skills</a>
+        <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <br>
+    <main>
+    <section id="home" style="background-color: black; color:white; ">
+        <br><br><br><br>
+        <center><h2 class="slides">Hi, I'm Fathima Hapra - a passionate student.</h2>
+        <p>with a deep love for learning, creating, and constantly pushing myself to grow.</p></center>
+        <br><br>
+        <center><a href="files/FATHIMA HAPRA (2).pdf" download class="bttn">Download My CV →</a></center>
+        <br><br><br><br>
+    </section>
+
+    <section id="about" style="background-color: white; background-color: whitesmoke;">
+        <center><h2>Who Am I??</h2></center>
+        <div class="para">
+            <br><br>
+        <p class="about">I'm Fathima Hapra- a passionate undergraduate student. I specialize in AI & Machine Learning (BCA) and leverage my recent HTML, CSS, and JavaScript training to build and deploy intelligent, user-friendly web applications.
+         I have gained hands-on experience in web development through a course/training.<br><br>
+        Recently, I've started exploring back-end development with Node.js and Express to expand my skill set and understand full-stack workflows. I enjoy learning new technologies, solving real-world problems, and contionuously improving the way people experience the web.</p><br><br>
+        </div>
+    </section>
+    <br><br>
+
+    <section id="experience" style=" background-color: whitesmoke; border: 2px solid black; padding: 20px; border-radius: 10px;">
+        <center><h2>My Experience</h2></center>
+        <b>Reachx Infotech | Web Developer (Sep 2025- Present)-Moodbidri, India</b><br><br>
+        <ul>
+        <li>Currently working as a Web Developer and Trainer, creating responsive websites while mentoring students in modern web technologies.</li>
+        </ul>
+        <br><br>
+        <b>Vision Flow Technologies | Full Stack Developer Intern (Feb - May 2025)- Mangalore, India</b>
+        <ul>
+            <li>Developed and deployed responsive web and mobile applications using React JS with Vite and React Native, achieving 30% faster load times.</li>
+            <li>Optimized UI consistency and ensured cross-platform performance for diverse devices.</li>
+        </ul><br><br>
+        <b>Code Lab Systems | Frontend Web Developer Intern (Oct - Nov 2023)-Mangalore, India</b>
+        <ul>
+            <li>Built visually engaging and responsive UIs with HTML, CSS, and JavaScript.</li>
+            <li>Built interactive React components with responsive and accessible design for better user experience.</li>
+        </ul>  
+    
+    
+    </section>
+    <section id="works">
+        <center><h2>My Works</h2></center>
+        <div class="container" style="background-color: bisque;">
+            <div class="card" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="pictures/laptop.jpg">
+                <a href="https://github.com/missriyasiddiq-arch/Portfolio.git" style="text-decoration: none;">Built a portfolio </p><br>
+             </div><br>
+             <div class="card" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="pictures/front-end.jpg">
+            </div><br>
+            <div class="card" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="pictures/code.jpg">
+              
+            </div>
+        </div>
+        </section><br>
+
+        
+        <section id="skills">
+            <center><h2>My Skills</h2></center>
+            <div class="skill">
+                <br><br>
+                <center>
+                <h3>Front-End: HTML, CSS, JavaScript</h3>
+                <h3>Back-end and Database: SQL</h3>
+                <h3>Tools and Other: GitHub, VS Code</h3>
+                <br><br>
+                <h3>Soft Skills/Collaboration</h3>
+                <h3>Problem-solving and debugging</h3>
+                <h3>Attention to detail & design sensitivity</h3>
+                <h3>Time management and self-learning</h3>
+                <h3>Adaptability and curiosity for new technologies</h3><br><br>
+                </center>
+            </div>    
+        </section>
+
+       <h2 class="title">Get in touch</h2>
+       <section id="contact" class="contact-sec">
+         <form >
+            
+            <div class="cntct">
+            <form id="contactForm">
+             <h2>Contact Me</h2>
+            <input type="text" placeholder="Full Name" required><br><br>
+            <input type="email" placeholder="Email ID" required><br><br>
+            <input type="email" placeholder="Mobile Number"><br><br>
+            <textarea rows="10" cols="20" placeholder="Your Message..." ></textarea><br>
+            <input type="button" class="sub"  value="Send Message" onclick="alert(' http://127.0.0.1:5500/task/project.html#contact         says\n\nSorry you cannot submit the form as there is no backend connection here')"> 
+            </form>
+            <script>
+            
+            </script>
+    </body>
+        </div>
+        </section> 
+
+        <br><br><br><br>
+        <footer class="foot">
+            <br>
+            <center>
+           <h3>LinkedIn | GitHub</h3>
+            <p>2025 &copy; Developed by Fathima Hapra</p>
+            </center>
+            <br>
+        </footer> 
+
+    </main>
+</body>
+</html>
